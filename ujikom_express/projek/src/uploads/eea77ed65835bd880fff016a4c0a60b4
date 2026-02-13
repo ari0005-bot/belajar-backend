@@ -1,0 +1,766 @@
+<!DOCTYPE html>
+<html lang="en-US">
+
+<head>
+    <title>Tentukan Langkah: Membantu Anak-Anak Kembali ke Sekolah | Donasi UNICEF | Donasi Untuk Anak Indonesia</title>
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+    <meta name="viewport" content="width=device-width, user-scalable=no">
+    <link rel="apple-touch-icon" href="https://www.supportunicefindonesia.org/assets/favicon/favicon-180x180.png" sizes="180x180">
+    <link rel="icon" href="https://www.supportunicefindonesia.org/assets/favicon/favicon-32x32.png" sizes="32x32" type="image/png">
+    <link rel="icon" href="https://www.supportunicefindonesia.org/assets/favicon/favicon-16x16.png" sizes="16x16" type="image/png">
+    <meta charset="utf-8">
+<meta name="og:image" content="https://www.supportunicefindonesia.org/media/post/human-driven-mobile-square.png?v=1759489925">
+<meta name="og:url" content="https://www.supportunicefindonesia.org/donate/tentukan-langkah-membantu-anak-anak-kembali-ke-sekolah-hd">
+<meta name="og:type" content="website">
+<meta name="description" content="Ada berbagai alasan kenapa mereka terpaksa tidak melanjutkan sekolah mereka: kesulitan ekonomi, akses sekolah yang sulit dijangkau, kehamilan yang tidak direncanakan, tuntutan bekerja untuk remaja laki-laki, dan kendala akomodasi untuk anak penyandang dis">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,400,500,700&amp;display=swap" />
+    <link rel="stylesheet" href="https://www.supportunicefindonesia.org/assets/css/jqarta-theme-light.css">
+    <link rel="stylesheet" href="https://www.supportunicefindonesia.org/assets/css/jqarta-df.css">
+    <link rel="stylesheet" href="https://www.supportunicefindonesia.org/sites/public/template/default/css/styles.min.css?v0_5_8_3">
+    <script src="https://cdn.optimizely.com/js/4966061899513856.js"></script>
+    <script type="text/javascript" src="https://www.supportunicefindonesia.org/assets/js/jqarta.js?v0_5_8_3"></script>
+    <script type="text/javascript" src="https://www.supportunicefindonesia.org/assets/js/jqarta.slidescroller.js"></script>
+    <link rel="stylesheet" type="text/css" href="/assets/vendor/splidejs/css/splide.min.css" />
+<script type="text/javascript" src="/assets/vendor/splidejs/js/splide.min.js" /></script>
+    
+            <!-- Google Tag Manager -->
+        <!--        <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':-->
+        <!--                    new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],-->
+        <!--                j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=-->
+        <!--                'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);-->
+        <!--            })(window,document,'script','dataLayer','GTM-PXT4Q9W');</script>-->
+        <!-- End Google Tag Manager -->
+
+        <!-- Google Tag Manager -->
+        <script>
+            function loadGTM() {
+                (function(w, d, s, l, i) {
+                    w[l] = w[l] || [];
+                    w[l].push({
+                        'gtm.start': new Date().getTime(),
+                        event: 'gtm.js'
+                    });
+                    var f = d.getElementsByTagName(s)[0],
+                        j = d.createElement(s),
+                        dl = l != 'dataLayer' ? '&l=' + l : '';
+                    j.async = true;
+                    j.src =
+                        'https://ga.supportunicefindonesia.org/gtm.js?id=' + i + dl;
+                    f.parentNode.insertBefore(j, f);
+                })(window, document, 'script', 'dataLayer', 'GTM-PXT4Q9W');
+            }
+
+            if (window.dataLayer) {
+                loadGTM();
+            } else {
+                window.addEventListener('dataLayerReady', loadGTM);
+            }
+            // (function(w, d, s, l, i) {
+            //     w[l] = w[l] || [];
+            //     w[l].push({
+            //         'gtm.start': new Date().getTime(),
+            //         event: 'gtm.js'
+            //     });
+            //     var f = d.getElementsByTagName(s)[0],
+            //         j = d.createElement(s),
+            //         dl = l != 'dataLayer' ? '&l=' + l : '';
+            //     j.async = true;
+            //     j.src =
+            //         'https://ga.supportunicefindonesia.org/gtm.js?id=' + i + dl;
+            //     f.parentNode.insertBefore(j, f);
+            // })(window, document, 'script', 'dataLayer', 'GTM-PXT4Q9W');
+        </script>
+        <!-- End Google Tag Manager -->
+    
+        <style>
+        .input.invalid-input:focus {
+            border: 2px solid red !important;
+        }
+    </style>
+    <style>
+        .input.invalid-input:focus {
+            border: 2px solid red !important;
+        }
+    </style>
+    <style>
+        .input.invalid-input:focus {
+            border: 1.5px solid red !important;
+        }
+
+        .desktop-contact .contact-item > .flex {
+            display: flex !important;
+            flex-direction: column;
+        }
+        
+        .mobile-contact .contact-item > .flex {
+            display: flex !important;
+            flex-direction: column;
+        }
+
+        .desktop-contact .contact-item > .flex > .contact-container > .contact-block {
+            margin-top: -16.5%;;
+            margin-right: 4px;
+        }
+
+        .mobile-contact .contact-item > .flex > .contact-container > .contact-block {
+            margin-top: -16.5%;;
+            margin-right: 8px;
+        }
+
+        .contact-item > :nth-child(3) {
+            margin-bottom: 12px;
+        }
+    </style>
+    
+    <script>
+        (function(h,o,t,j,a,r){
+            h.hj=h.hj||function(){(h.hj.q=h.hj.q||[]).push(arguments)};
+            h._hjSettings={hjid:2902454,hjsv:7};
+            a=o.getElementsByTagName('head')[0];
+            r=o.createElement('script');r.async=1;
+            r.src=t+h._hjSettings.hjid+j+h._hjSettings.hjsv;
+            a.appendChild(r);
+        })(window,document,'https://static.hotjar.com/c/hotjar-','.js?sv=');
+    </script>
+</head>
+
+<body class="bg-color">
+
+            <!-- Google Tag Manager (noscript) -->
+        <!--    <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-PXT4Q9W"-->
+        <!--                      height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>-->
+        <!-- End Google Tag Manager (noscript) -->
+
+        <!-- Google Tag Manager (noscript) -->
+        <noscript>
+            <iframe src=https://ga.supportunicefindonesia.org/ns.html?id=GTM-PXT4Q9W height="0" width="0" style="display:none;visibility:hidden"></iframe>
+        </noscript>
+        <!-- End Google Tag Manager (noscript) -->
+    
+        <header id="navbar" class="elevation-22">
+        <div class="wrapper flex justify-between">
+            <a href="https://www.supportunicefindonesia.org " id="nav_img">
+                <picture>
+                    <source media="(max-width:500px)" srcset="https://www.supportunicefindonesia.org/sites/public/template/default/img/unicef-indonesia-m.png">
+                    <img alt="Unicef Indonesia" class="hero-mobile xw-100 block" src="https://www.supportunicefindonesia.org/sites/public/template/default/img/unicef-indonesia.png">
+                </picture>
+            </a>
+            <div>
+                                <button aria-label="Nav menu burger" id="nav_menu_burger" class="button ui-white rounded-circle ripple large" data-role="offcanvas:toggle" offcanvas-target="#slidemenu">
+                    <svg height="32" width="32" fill="currentColor">
+                        <use xlink:href="/assets/symbols.svg#icon-menu"></use>
+                    </svg>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <div id="slidemenu" class="offcanvas" data-role="offcanvas" offcanvas-hide-scrollbar="no" offcanvas-placement="end">
+        <button id="slidemenu-close-btn" type="button" class="button button-close rounded-circle ui-white large" offcanvas-dismiss></button>
+        <ul class="p-10 absolute pos-center xw-100">
+            <li><a href="/">Halaman Donasi</a></li>
+
+            <li><a href="https://www.supportunicefindonesia.org/panduan-donasi" >Panduan Donasi</a></li><li><a href="https://www.supportunicefindonesia.org/faq" >Pertanyaan Umum</a></li><li><a href="https://www.supportunicefindonesia.org/contact-us" >Hubungi Kami</a></li><li><a href="https://www.unicef.org/indonesia/id/what-we-do?utm_source=ID-DigitalFRsite&utm_medium=referral" target="_blank">Upaya Kami</a></li><li><a href="https://www.unicef.org/indonesia/id/topics/laporan-tahunan?utm_source=IDDigitalFRSite&utm_medium=referral&utm_content=HamburgerBar" target="_blank">Dampak Positif Donasi</a></li>
+        </ul>
+    </div>
+
+    
+<main id="campaign-page" class="hero-is-parallax">
+    
+    <!-- HERO IMAGE -->
+
+            <div  class="hero hero-responsive">
+                    <picture>
+                <source media="(max-width:1050px)" srcset="https://www.supportunicefindonesia.org/media/post/human-driven-mobile-square.png?v=1759489925">
+                <img class="hero-image" src="https://www.supportunicefindonesia.org/media/post/1-versi-desktop-human-fix-68dfaf8d955db.jpg?v=1759489933">
+            </picture>
+            </div>
+            <!--END-->
+
+
+
+            <!-- DONATE FORM DEFAULT CAMPAIGN-->
+        <section id="donate-form-section" style="top: 0px;">
+            <div class="wrapper flex gap-7">
+                <div class="flex-grow-1"></div>
+                <div class="content-right-space">
+
+                    
+<form id="form-donate" method="post" data-token="60b94b11366c1acbcbba2ed1da3048c65cddacf839defc6512594c8a5246df4a" class="donate-form form-validation elevation-6 bg-white" data-donatetype="1" novalidate>
+            <div class="button-group grid cols-2 rounded-pill my-7">
+            <a type="button" class="button outline ui-primary   px-0  ripple active" href="https://www.supportunicefindonesia.org/donate/tentukan-langkah-membantu-anak-anak-kembali-ke-sekolah-hd">
+                <img id="img_pendekar" src="https://www.supportunicefindonesia.org/sites/public/template/default/img/pendekar-anak-highress.png" alt="pendekar-anak" class="absolute" height="66" width="57">
+                <span class="control-uppercase">PENDEKAR ANAK</span>
+            </a>
+            <a type="button" class="button outline ui-primary   px-0 ripple " href="https://www.supportunicefindonesia.org/oneoff-donate/tentukan-langkah-membantu-anak-anak-kembali-ke-sekolah-hd">
+                <span class="control-uppercase">Donasi Satu Kali</span>
+            </a>
+        </div>
+    
+    <input type="hidden" name="donate_id" value="252">
+    <input type="hidden" name="donate_type" value="1">
+    <input type="hidden" name="utm" value="3tNSUuRAP55gTFQm/oFTpjmBwDTvMlmGZ+Kl7/+YNro=">
+
+    
+<script>
+    function change_info(wording_text, img_src, stock_hampers = null) {
+        let textElement = document.getElementById("text");
+        let imageElement = document.getElementById("image");
+
+        let stockElement = document.getElementById("stock-remain");
+        let stockPercentElement = document.getElementById("stock-percent");
+
+        textElement ? textElement.textContent = wording_text : '';
+        imageElement ? imageElement.src = img_src : '';
+        if(!img_src)imageElement.style.display = "none";
+    }
+
+    function handleRadioChange() {
+        let checkedRadio = document.querySelector('input[name="donate_nominal"]:checked');
+
+        let imageId = document.getElementById("image");
+        let textId = document.getElementById("text");
+
+        let stockRemainId = document.getElementById("stock-remain");
+        let stockPercentId = document.getElementById("stock-percent");
+
+        if (checkedRadio) {
+            let wording_text = checkedRadio.getAttribute("data-wording");
+            let img_src = checkedRadio.getAttribute("data-img-src");
+            let selectedNominal = parseFloat(checkedRadio.value.replace(',', ''));
+
+            let defaultNominal = parseFloat("250000".replace(',', ''));
+            // let smallestNominal = parseFloat("".replace(',', ''));
+            let smallestNominal = parseFloat("".replace(',', ''));
+
+            let stock_special_remain = checkedRadio.getAttribute("data-stock-remain") != null ? checkedRadio.getAttribute("data-stock-remain") : null;
+            let stock_special_percent = checkedRadio.getAttribute("data-stock-percent") != null ? checkedRadio.getAttribute("data-stock-percent") : null;
+            const stock_special = [stock_special_remain, stock_special_percent];
+
+            if (stock_special_remain && stock_special_percent) {
+                if (img_src.includes("merah-putih")) {
+                    imageId.style.marginBottom = "0.5rem";
+                    imageId.style.width = "70%";
+                } else {
+                    imageId.style.width = "80%";
+                    imageId.style.marginBottom = "0";
+                }
+
+                stockPercentId.style.background = `radial-gradient(closest-side, white 86%, transparent 80% 100%),conic-gradient(#1EABE1 ${stock_special[1]}%, lightgrey 0)`;
+                stockPercentId.style.background = `-webkit-radial-gradient(closest-side, white 86%, transparent 80% 100%),conic-gradient(#1EABE1 ${stock_special[1]}%, lightgrey 0)`;
+                stockPercentId.style.background = `-moz-radial-gradient(closest-side, white 86%, transparent 80% 100%),conic-gradient(#1EABE1 ${stock_special[1]}%, lightgrey 0)`;
+                stockPercentId.style.background = `-ms-radial-gradient(closest-side, white 86%, transparent 80% 100%),conic-gradient(#1EABE1 ${stock_special[1]}%, lightgrey 0)`;
+                stockPercentId.style.background = `-o-radial-gradient(closest-side, white 86%, transparent 80% 100%),conic-gradient(#1EABE1 ${stock_special[1]}%, lightgrey 0)`;
+                stockPercentId.style.borderRadius = "50%";
+
+                stockRemainId.textContent = stock_special[0];
+            }
+
+            if (imageId) {
+                // if (selectedNominal < defaultNominal) {
+                if (selectedNominal < smallestNominal) {
+                    imageId.style.display = "none";
+                } else {
+                    imageId.style.display = "block";
+                    change_info(wording_text, img_src, stock_special);
+                }
+            } else {
+                // if (!(selectedNominal < defaultNominal)) {
+                if (!(selectedNominal < smallestNominal)) {
+                    change_info(wording_text, img_src, stock_special);
+                }
+            }
+        } else {
+            if (imageId || textId) {
+                if(textId){
+                    textId.textContent = "Donasi Rp 200.000/bulan untuk Bantu Anak Indonesia";
+                }
+                imageId.src = "";
+                imageId.style.display = "block";
+            }
+        }
+    }
+
+    window.onload = function() {
+        handleRadioChange();
+        document.querySelectorAll('input[name="donate_nominal"]').forEach(function(radio) {
+            radio.addEventListener('change', handleRadioChange);
+        });
+    }
+</script>
+    <div class="donate-form-caption my-6">
+                <p style="text-align: center;"><span style="color: rgb(28, 171, 226);"><strong>BERIKAN KEBAIKAN UNTUK PERUBAHAN JANGKA PANJANG<br>DI HIDUP ANAK INDONESIA</strong></span></p>
+<p style="text-align: center;"><img src="https://www.supportunicefindonesia.org/media/library/list-of-benefits-unicef-gpa.png"></p>            </div>
+
+    <div>
+        <div class="donate-values grid cols-2 gap-5 mt-8">    <input type="radio" autocomplete="off" name="donate_nominal" class="donate_nominal " id="btn-radio1-0" value="200000"  required>
+    <label for="btn-radio1-0" class="button  ui-primary p-sm-0" data-role="tooltip" tooltip-placement="top" title="Donasi Rp 200.000/bulan untuk Bantu Anak Indonesia">Rp 200.000 / bln</label>    <input type="radio" autocomplete="off" name="donate_nominal" class="donate_nominal " id="btn-radio1-1" value="150000"  required>
+    <label for="btn-radio1-1" class="button  ui-primary p-sm-0" data-role="tooltip" tooltip-placement="top" title="Donasi Rp 150.000/bulan untuk Bantu Anak Indonesia">Rp 150.000 / bln</label>    <input type="radio" autocomplete="off" name="donate_nominal" class="donate_nominal default-checked" id="btn-radio1-2" value="250000" checked required>
+    <label for="btn-radio1-2" class="button  ui-primary p-sm-0" data-role="tooltip" tooltip-placement="bottom" title="Donasi Rp 250.000/bulan untuk Bantu Anak Indonesia">Rp 250.000 / bln</label>    <input type="radio" autocomplete="off" name="donate_nominal" class="donate_nominal " id="btn-radio1-3" value="300000"  required>
+    <label for="btn-radio1-3" class="button  ui-primary p-sm-0" data-role="tooltip" tooltip-placement="bottom" title="Donasi Rp 300.000/bulan untuk Bantu Anak Indonesia">Rp 300.000 / bln</label></div><span id="displayOtherNominal1">
+<input type="radio" autocomplete="off" name="donate_nominal" data-min="100000" data-max="200000000"
+class="donate_nominal_other" id="nominal_other_radio1" required>
+<div class="w-100 option-other input-group mt-5">
+<label>Rp.</label>
+<input id="nominal_other_input1" oninvalid="this.setCustomValidity('Pilih nominal donasi atau tuliskan jumlah nominal lainnya yang sesuai')" autocomplete="off" class="input" type="text" value="" placeholder="Jumlah Lainnya">
+</div>
+</span>        <div id="payment_method" class="flex justify-between gap-5 relative">
+            <!-- <input type="text" class="input" autocomplete="off" style="position:absolute;opacity:0;pointer-events:none" id="paymentChannelId" name="donate_via" required onfocus="this.setCustomValidity('')" oninvalid="this.setCustomValidity('Pilih Metode Pembayaran Donasi Anda')"> -->
+            <input type="text" class="input" autocomplete="off" style="position:absolute;opacity:0;pointer-events:none" id="paymentChannelId" name="donate_via" required>
+            <div class="payment-section"></div>
+            <div class="payment-selected">Pilih metode pembayaran</div>
+            <button type="button" data-role="offcanvas:toggle" offcanvas-target="#payment-channels" class="button ui-primary caret">Pilih</button>
+        </div>
+        <span id="error_payment_selection" style="display: none; color:red; font-size: 12px; font-style: italic; margin-bottom: 7px;"></span>
+
+        <div class="fs-2 text-mute mt-10">Lengkapi data Anda</div>
+
+        <div class="grid gap-5 mt-8">
+            <!-- <input maxlength="40" class="input" type="text" value="" id="donate_name" name="donate_name" placeholder="Nama lengkap" required oninput="this.setCustomValidity('')" oninvalid="this.setCustomValidity('Masukkan Nama Anda Dengan Benar')"> -->
+            <input maxlength="40" class="input" type="text" value="" id="donate_name" name="donate_name" placeholder="Nama lengkap" required>
+            <span id="error_donate_name" style="display: none; color:red; font-size: 12px; font-style: italic; margin-bottom: 7px;"></span>
+            <!-- <input class="input" type="email" value="" id="donate_email" name="donate_email" placeholder="Alamat email" required oninput="this.setCustomValidity('')" oninvalid="this.setCustomValidity('Masukkan Alamat Email Dengan Benar')"> -->
+            <input class="input" type="email" value="" id="donate_email" name="donate_email" placeholder="Alamat email" required>
+            <span id="error_donate_email" style="display: none; color:red; font-size: 12px; font-style: italic; margin-bottom: 7px;"></span>
+            <!-- <input class="input" type="text" value="" id="donate_phone" name="donate_phone" placeholder="Nomor telepon"> -->
+            <input maxlength="13" class="input" type="text" value="" id="donate_phone" name="donate_phone" placeholder="Nomor telepon">
+            <span id="error_donate_phone" style="display: none; color:red; font-size: 12px; font-style: italic; margin-bottom: 7px;"></span>
+        </div>
+
+        
+            <!-- HAS GIFT -->
+            <div id="donate_address_container" data-minimal-nominal="100000">
+                <div class="fs-2 text-mute mt-10">Alamat</div>
+                <textarea maxlength="255" class="input mt-8" data-role="autosize" autosize-min-lines="3" id="donate_address" name="donate_address" placeholder="Nama Jalan, RT/RW, No. Rumah, Kelurahan, Kecamatan, Kota, Provinsi, Kode Pos"></textarea>
+                <span id="error_donate_address" style="display: none; color:red; font-size: 12px; font-style: italic; margin-bottom: 7px;"></span>
+            </div>
+
+                            <!--label id="donate_address_aggrement" class="labeled-control mt-10">
+                    <input type="checkbox" class="checkbox" autocomplete="off" id="donate_gift_checkbox" value="1" name="donate_gift">
+                    <div>Saya bersedia mendapatkan gift dari UNICEF</div>
+                </label-->
+            
+            <!-- HAS GIFT END-->
+        
+                    <button type="submit" class="button fill ui-secondary  ripple w-100 mt-8 mb-5">Bantu Sekarang</button>
+        
+                    <div class="mt-4 text-mute fs-2" style="font-size: 0.8rem;">
+                <p style="text-align: justify;"><span style="font-size: 8pt;">Dengan klik tombol <strong>&ldquo;Bantu Sekarang&rdquo;</strong>, Anda mengijinkan UNICEF menyimpan data pribadi Anda serta menyampaikan perkembangan program dengan menghubungi Anda melalui telepon, email, dan WhatsApp.</span></p>            </div>
+        
+        
+        <div class="flex align-items-center justify-center gap-3">
+                            <img style="max-width: 6rem; max-height: 2rem" src="https://www.supportunicefindonesia.org/sites/public/template/default/img/security/logo-iso27001-new.png" alt="" class="img ui-white">
+                            <img style="max-width: 6rem; max-height: 2rem" src="https://www.supportunicefindonesia.org/sites/public/template/default/img/security/logo-aes256.png" alt="" class="img ui-white">
+                            <img style="max-width: 6rem; max-height: 2rem" src="https://www.supportunicefindonesia.org/sites/public/template/default/img/security/logo-pci-new.png" alt="" class="img ui-white">
+                            <img style="max-width: 6rem; max-height: 2rem" src="https://www.supportunicefindonesia.org/sites/public/template/default/img/security/logo-ssl-new.png" alt="" class="img ui-white">
+                    </div>
+
+    </div>
+
+    </div>
+</form>                </div>
+            </div>
+        </section>
+        <!--END-->
+    
+
+
+    <!-- PAGE CONTENT -->
+    <section id="page-content-section" class="bg-color">
+
+    <div class="absolute" style="left:50%; top:-2.5rem">
+        <ul class="hero-slider-indicator carousel-indicator"></ul>
+    </div>
+        <div class="wrapper flex gap-7 pb-12">
+            <article class="content">
+                <p style="text-align: left;"><span style="font-size: 12pt;"><em><span style="color: rgb(28, 171, 226);"><strong>"Banyak Anak Siap Kembali Merancang Masa Depannya, Mari Buka Jalan Mereka."</strong></span></em></span></p>
+<p dir="ltr"><span style="font-size: 12pt;">Ratusan ribu anak Indonesia punya mimpi besar, namun langkah mereka cukup menantang karena banyaknya keterbatasan. Dengan Anda <span style="color: rgb(28, 171, 226);"><strong>#BeraniBerbuatBaik</strong></span> hari ini, maka hal tersebut akan menjadi awal baru yang mereka nantikan.</span></p>
+<p dir="ltr"><span style="font-size: 12pt;">Ada yang ingin jadi guru atau ada juga yang ingin jadi dokter. Semangat mereka sungguh luar biasa, bahkan tak pernah padam dalam menunggu kesempatan itu datang. Kita bisa jadi bagian dari terwujudnya sebuah mimpi itu.</span></p>
+<p dir="ltr" style="text-align: left;"><span style="font-size: 12pt;"><em><span style="color: rgb(28, 171, 226);"><strong>Bantu mereka wujudkan mimpi dengan sisihkan rezeki untuk berdonasi.</strong></span></em></span></p>
+<p style="text-align: center;">&nbsp;</p>
+<p style="text-align: left;"><span style="color: rgb(28, 171, 226); font-size: 18pt;"><strong>Setiap donasi Anda adalah kunci yang membuka pintu masa depan bagi seorang anak.</strong></span></p>
+<p style="text-align: left;">UNICEF mengerti, berkomitmen untuk kebaikan dalam jangka waktu yang panjang itu perlu pertimbangan matang. Butuh kesiapan hati, rasa percaya dan rasa aman sepanjang Anda berdonasi. Untuk itu, UNICEF memastikan Anda akan mendapatkan:</p>
+<div id="image-container"><img src="https://www.supportunicefindonesia.org/media/library/apresiasi-laporan-rasa-aman-01.png" width="395" height="592"> <img src="https://www.supportunicefindonesia.org/media/library/apresiasi-laporan-rasa-aman-02.png" width="418" height="627"> <img src="https://www.supportunicefindonesia.org/media/library/apresiasi-laporan-rasa-aman-03.png" width="425" height="638"></div>
+<p style="text-align: center;">&nbsp;</p>
+<p style="text-align: center;"><span style="color: rgb(28, 171, 226); font-size: 12pt;"><strong><span class="TextRun MacChromeBold SCXW193342236 BCX0" lang="EN-US" xml:lang="EN-US" data-contrast="none"><span class="NormalTextRun SpellingErrorV2Themed SCXW193342236 BCX0">Kepedulian</span><span class="NormalTextRun CommentStart SCXW193342236 BCX0"> Anda</span> <span class="NormalTextRun SpellingErrorV2Themed SCXW193342236 BCX0">lewat</span> <span class="NormalTextRun SpellingErrorV2Themed SCXW193342236 BCX0">berdonasi</span> <span class="NormalTextRun SCXW193342236 BCX0">akan</span></span><span class="LineBreakBlob BlobObject DragDrop SCXW193342236 BCX0"><br class="SCXW193342236 BCX0"></span><span class="TextRun MacChromeBold SCXW193342236 BCX0" lang="EN-US" xml:lang="EN-US" data-contrast="none"> <span class="NormalTextRun SpellingErrorV2Themed SCXW193342236 BCX0">mengubah</span> <span class="NormalTextRun SpellingErrorV2Themed SCXW193342236 BCX0">hidup</span> <span class="NormalTextRun SpellingErrorV2Themed SCXW193342236 BCX0">lebih</span> <span class="NormalTextRun SpellingErrorV2Themed SCXW193342236 BCX0">banyak</span> <span class="NormalTextRun SpellingErrorV2Themed SCXW193342236 BCX0">lagi</span> <span class="NormalTextRun SpellingErrorV2Themed SCXW193342236 BCX0">anak-anak</span><span class="NormalTextRun SCXW193342236 BCX0"> Indonesia!</span></span></strong></span></p>
+<p style="text-align: center;"><a href="#top"><span style="color: rgb(28, 171, 226); font-size: 14pt;"><strong><span class="TextRun MacChromeBold SCXW193342236 BCX0" lang="EN-US" xml:lang="EN-US" data-contrast="none"><span class="NormalTextRun SCXW193342236 BCX0"><img src="https://www.supportunicefindonesia.org/media/library/bantu-sekarang.png" width="440" height="50"></span></span></strong></span></a></p>
+<p><span style="color: rgb(28, 171, 226); font-size: 14pt;"><strong>Belum yakin berdonasi bulanan?</strong></span></p>
+<p>Setiap donasi sangat berarti! Belum yakin berdonasi bulanan, bukan berarti Anda tidak bisa berkontribusi untuk anak-anak Indonesia. UNICEF juga menyediakan kesempatan untuk Anda yang ingin berdonasi satu kali di <a href="https://www.supportunicefindonesia.org/oneoff-donate/tentukan-langkah-membantu-anak-anak-kembali-ke-sekolah-hd"><span style="color: rgb(28, 171, 226);"><strong>link ini</strong></span></a>.</p>
+<p>&nbsp;</p>
+<p style="text-align: left;"><span style="font-size: 12pt; color: rgb(35, 111, 161);"><strong>UNICEF bekerja bersama para mitra, termasuk pemerintah, sektor swasta, dan masyarakat untuk membantu anak-anak yang paling rentan dan membutuhkan.</strong></span></p>
+<p style="text-align: left;"><span style="font-size: 12pt; color: rgb(35, 111, 161);"><strong>Donasi yang terkumpul juga akan disalurkan ke program-program kesejahteraan anak lainnya.</strong></span></p>                <!--  -->
+
+            </article>
+            <div class="content-right-space"></div>
+
+        </div>
+            </section>
+    <!--END-->
+
+
+
+    
+
+    <!-- BLOCK FOOTER -->
+                <section id="page-about-section" class="py-10">
+                <div class="wrapper py-12">
+
+                    <div class="fs-5 rfs-xs-4">
+                        <div class="bold mb-4"><strong>TENTANG UNICEF INDONESIA</strong></div>
+<p><strong>UNICEF</strong> bersama <strong>Pemerintah Indonesia</strong>, organisasi setempat, pihak swasta dan masyarakat memiliki tujuan untuk memenuhi hak-hak dasar <strong>anak Indonesia</strong>.</p>
+<p>Mengusung program dengan fokus utama mendukung bantuan teknis, penguatan kapasitas, advokasi, formulasi kebijakan dan promosi isu-isu <strong>anak di Indonesia</strong> untuk menuntaskan <strong>jutaan</strong> permasalahannya.&nbsp;</p>                    </div>
+                </div>
+
+            </section>
+        <!--END-->
+
+</main>
+
+<div id="payment-channels" class="offcanvas" data-role="offcanvas" offcanvas-hide-scrollbar="no" offcanvas-placement="end">
+    <button type="button" class="button button-close rounded-circle" offcanvas-dismiss></button>
+    <div class="pc-container tiny-scrollbar">
+        <div class="pc-group"><div class="pc-group-title">Credit Card</div><div class="pc-group-item"><button class="pc-item button" data-action="/doku/payment" data-group="Credit Card" data-use-phone="0" data-id="12" data-provider="doku">
+                        <img src="/assets/images/payments/mastercard.png" >
+                        <span>Master Card</span>
+                    </button>
+<button class="pc-item button" data-action="/doku/payment" data-group="Credit Card" data-use-phone="0" data-id="9" data-provider="doku">
+                        <img src="/assets/images/payments/visa.png" >
+                        <span>VISA</span>
+                    </button></div></div><div class="pc-group"><div class="pc-group-title">Debit Card</div><div class="pc-group-item"><button class="pc-item button" data-role="modal:show" modal-target="#modal-default" data-action="/xendit/debit-card" data-group="Debit Card" data-use-phone="0" data-id="62" data-provider="xendit">
+                        <img src="/assets/images/payments/mandiri.png" >
+                        <span>Bank Mandiri</span>
+                    </button>
+<button class="pc-item button" data-role="modal:show" modal-target="#modal-default" data-action="/xendit/debit-card" data-group="Debit Card" data-use-phone="1" data-id="63" data-provider="xendit">
+                        <img src="/assets/images/payments/newbri.png" >
+                        <span>Bank BRI</span>
+                    </button>
+<button class="pc-item button" data-action="/doku/payment" data-group="Debit Card" data-use-phone="0" data-id="20" data-provider="doku">
+                        <img src="/assets/images/payments/jenius.png" >
+                        <span>Jenius</span>
+                    </button></div></div><div class="pc-group"><div class="pc-group-title">eWallet</div><div class="pc-group-item"><button class="pc-item button" data-action="/xendit/ewallet" data-group="eWallet" data-use-phone="1" data-id="18" data-provider="xendit">
+                        <img src="/assets/images/payments/dana.png" >
+                        <span>DANA</span>
+                    </button>
+<button class="pc-item button" data-role="modal:show" modal-target="#modal-default" data-action="/midtrans/ewallet" data-group="eWallet" data-use-phone="1" data-id="15" data-provider="midtrans">
+                        <img src="/assets/images/payments/gopay.png" >
+                        <span>GOPAY</span>
+                    </button>
+<button class="pc-item button" data-role="modal:show" modal-target="#modal-default" data-action="/xendit/ewallet" data-group="eWallet" data-use-phone="1" data-id="65" data-provider="xendit">
+                        <img src="/assets/images/payments/newovo.png" >
+                        <span>OVO</span>
+                    </button>
+<button class="pc-item button" data-action="/xendit/ewallet" data-group="eWallet" data-use-phone="1" data-id="64" data-provider="xendit">
+                        <img src="/assets/images/payments/shopeepaytokenization.png" >
+                        <span>ShopeePay</span>
+                    </button></div></div>    </div>
+</div>
+<pre></pre>
+
+<script src="https://cdn.jsdelivr.net/npm/cleave.js@1.6.0/dist/cleave.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/cleave.js@1.6.0/dist/addons/cleave-phone.id.js"></script>
+
+<style>
+/* Lightbox backdrop */
+.lightbox {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.8);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 9999;
+}
+
+/* Image inside lightbox */
+.lightbox img {
+  max-width: 90%;
+  max-height: 90%;
+  border-radius: 8px;
+}
+</style>
+
+
+<script>
+    document.addEventListener("DOMContentLoaded", function () {
+                window.dataLayer = window.dataLayer || [];
+
+        const campaignTypes = {
+            1: { title: "Default", value: 1 },
+            2: { title: "Consideration", value: 2 },
+            3: { title: "One Off Donation Tracker", value: 3 },
+            4: { title: "Monthly Donation Tracker", value: 4 },
+        };
+
+        let pageMetaDataLayer = {
+            event: "Page Meta",
+            siteName: "UNICEF Indonesia",
+            pageTitle: document.title,
+            pageLanguage: "id",
+            country_code: "ID",
+            fullPageReferrer: document.referrer,
+            originalPageUrl: window.location.href,
+            userRegion: "EAP",
+            pageOwner: "Indonesia",
+            fundType: "PFP",
+            donorType: "Individual",
+            fundsDestinations: "Tentukan Langkah: Membantu Anak-Anak Kembali ke Sekolah",
+            donationAmount: "250000",
+            donationType: "Monthly Donation",
+            defaultDonationType: "Monthly Donation",
+            campaignType: "Default",
+        }
+
+                    pageMetaDataLayer['defaultAmountMonthlySelected'] = '250000.00 IDR';
+            pageMetaDataLayer['defaultAmountsMonthly'] = '200000.00|150000.00|250000.00|300000.00|IDR';
+        
+                    pageMetaDataLayer['defaultAmountOnceSelected'] = '750000.00 IDR';
+            pageMetaDataLayer['defaultAmountsOnce'] = '300000.00|600000.00|750000.00|1500000.00|IDR';
+        
+        window.dataLayer.push(pageMetaDataLayer);
+        // console.log(window.dataLayer)
+
+        window.dispatchEvent(new Event('dataLayerReady'));
+    
+        window.dataLayer.push({
+            event: "donation_funnel",
+            funnelStep: "Personal Information",
+            funnelStepNumber: "2"
+        });
+    
+        window.dataLayer.push({
+            event: "donation_funnel",
+            funnelStep: "Payment Information",
+            funnelStepNumber: "2"
+        });
+        
+
+        window.dataLayer.push({ ecommerce: null });
+        window.dataLayer.push({
+            event: "begin_checkout",
+            ecommerce: {
+                currency: "IDR",
+                value: 250000,
+                items: [
+                    {
+                        item_id: "tentukan-langkah-membantu-anak-anak-kembali-ke-sekolah-hd",
+                        item_name: "Donation",
+                        item_brand: "UNICEF - Indonesia",
+                        item_category: "Monthly Donation",
+                        price: 250000,
+                        quantity: 1
+                    }
+                ]
+            }
+        });
+        // console.log(window.dataLayer)
+        
+        
+    });
+
+    var __checkout_product = {
+        item_id: 'tentukan-langkah-membantu-anak-anak-kembali-ke-sekolah-hd',
+        item_name: "Donation",
+        item_brand: "UNICEF - Indonesia",
+        item_category: 'Monthly Donation',
+        // price: donate_nominal,
+        quantity: 1
+    };
+
+        const urlParams = new URLSearchParams(window.location.search);
+
+        let source = urlParams.get('utm_source') != null ? `utm_source=${urlParams.get('utm_source')}` : ''
+        let medium = urlParams.get('utm_medium') != null ? `&utm_medium=${urlParams.get('utm_medium')}` : ''
+        let campaign = urlParams.get('utm_campaign') != null ? `&utm_campaign=${urlParams.get('utm_campaign')}` : ''
+        let content = urlParams.get('utm_content') != null ? `&utm_content=${urlParams.get('utm_content')}` : ''
+
+        // Handle the old button without a number (id="utm-anchor")
+        const oldLink = document.getElementById('utm-anchor');
+        // console.log('Current href:', currentHref);
+        
+        if(oldLink && urlParams.size > 0) {
+            const currentHref = oldLink.getAttribute('href');
+            oldLink.setAttribute('href', currentHref + '?' + source + medium + campaign + content);
+            // console.log('New href:', oldLink.getAttribute('href'));
+        }
+
+        // Handle the new buttons with numbered IDs (e.g., utm-anchor-1, utm-anchor-2, etc.)
+        let buttonCount = 10; // Adjust this based on the max number of expected buttons
+
+        if (urlParams.size > 0) {
+            for (let i = 1; i <= buttonCount; i++) {
+                let numberedLink = document.getElementById(`utm-anchor-${i}`);
+                if (numberedLink) {
+                    const currentHref = numberedLink.getAttribute('href');
+                    // Update href by adding UTM parameters
+                    numberedLink.setAttribute('href', currentHref + '?' + source + medium + campaign + content);
+                }
+            }
+        }
+
+        // console.log(urlParams.size)
+
+        function updateImageSrc() {
+            const img = document.getElementById('dynamic-image');
+            if(img){
+                if (window.innerWidth <= 768) {
+                    img.src = 'https://www.supportunicefindonesia.org/media/library/apgb-quadrant-mobilever.png';
+                } else {
+                    img.src = 'https://www.supportunicefindonesia.org/media/library/quadrant.png';
+                }
+            }
+        }
+        
+        updateImageSrc();
+
+        window.addEventListener('resize', updateImageSrc);
+
+                </script>
+
+<script async src="//www.instagram.com/embed.js"></script>
+    <div class="modal" data-role="modal" id="modal-default">
+        <div class="modal-dialog elevation-24" style="max-width: 500px;">
+            <div class="modal-body text-center p-5 my-5 mx-auto" style="min-height: auto; width: 100%">
+                <button id="modal-button-close" class="button-close float-right" style="margin-top: -15.8px; margin-right: -6px;"></button>
+                <p id="notification-message" class="p-5 m-2" style="margin-bottom: 0;"></p>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        jQarta.load()
+    </script>
+
+            <script src="https://www.supportunicefindonesia.org/sites/public/template/default/js/site.bundle.js?v0_5_8_3"></script>
+    
+    <script>
+        let changeZIndexTemp = document.querySelector('.hero.hero-responsive.bg-white')
+
+        if (changeZIndexTemp) {
+            changeZIndexTemp.style.zIndex = ''
+        }
+
+        let checkMarginTopTemp = document.querySelectorAll('.hero-responsive')
+
+        if (checkMarginTopTemp[0]) {
+            checkMarginTopTemp[0].style.marginTop = '0 !important'
+        }
+
+        // const theIframe = document.querySelector('iframe');
+        let theIframe = document.querySelector('iframe[src="https://49e9419e366c40b1b2d8ca91df779750.elf.site"]');
+
+        if (theIframe) {
+            theIframe.style.removeProperty('width');
+            theIframe.style.maxWidth = '640px';
+    
+            function updateIframeWidth() {
+                if (window.innerWidth > 640) {
+                    theIframe.style.width = '600px';
+                } else {
+                    theIframe.style.removeProperty('width');
+                }
+            }
+
+            updateIframeWidth();
+
+            window.addEventListener('resize', updateIframeWidth);
+        }
+    </script>
+
+    <footer id="page-footer" class="desktop-footer">
+        <div class="wrapper py-12">
+            <div class="flex  align-items-center flex-sm-column	 gap-8 xbg-red ">
+                <div class="srink-0"><img alt="Footer" src="https://www.supportunicefindonesia.org/sites/public/template/default/img/unicef.png"></div>
+                <div class="w-100 text-sm-center">
+                    <div class="mb-4">
+                        <a href="https://www.unicef.org/indonesia/id/tentang-kami?utm_source=ID-DigitalFRsite&amp;utm_medium=referral" target="_blank" class="block-sm">TENTANG UNICEF INDONESIA</a> <span class="hide-sm">| </span>
+                        <a href="https://www.supportunicefindonesia.org/faq?utm_source=footer" target="_blank" class="block-sm">FAQ</a> <span class="hide-sm">| </span>
+                        <a href="https://www.unicef.org/legal?utm_source=ID-DigitalFRsite&amp;utm_medium=referral" class="block-sm" target="_blank">LEGAL</a> <span class="hide-sm">| </span>
+                        <a href="https://www.unicef.org/?utm_source=ID-DigitalFRsite&amp;utm_medium=referral" class="block-sm" target="_blank">UNICEF GLOBAL SITE</a>
+                    </div>
+
+                    <span class="fs-2">Registrasi No: 05723/D.5/05/2020</span>
+                    <span class=" fs-2">BAPPENAS - CPAP GOI - UNICEF 2021-2025</span>
+
+                    <hr style="border-color: #1a1a1a; opacity: 0.1">
+                    
+                    <div class="flex align-items-center flex-sm-column justify-between gap-1">
+                        <div class="flex align-items-center flex-sm-column mb-2">
+                            <a href="tel:02131111200">
+                                <img alt="icon phone" style="max-width: 18rem; max-height: 6rem" src="https://www.supportunicefindonesia.org/sites/public/template/default/img/white - call.png" alt="" class="img large ui-white">
+                            </a>
+                            <a href="mailto:donorlove@unicef.id">
+                                <img alt="icon email" style="max-width: 14rem; max-height: 6rem;  margin-top: 2rem; margin-left: -11.8rem;" src="https://www.supportunicefindonesia.org/sites/public/template/default/img/white email.png" alt="" class="img large ui-white">
+                            </a>
+                        </div>
+
+                        <div class="text-center">
+                            <p>Keamanan dan Privasi</p>
+                            <div class="flex flex-sm-column align-items-center gap-1">
+                                <div class="flex gap-1">
+                                                                            <img alt="item" style="max-width: 6rem; max-height: 2rem" src="https://www.supportunicefindonesia.org/sites/public/template/default/img/security/logo-iso27001-white.png" alt="" class="img large ui-white">
+                                                                            <img alt="item" style="max-width: 6rem; max-height: 2rem" src="https://www.supportunicefindonesia.org/sites/public/template/default/img/security/logo-aes256-new.png" alt="" class="img large ui-white">
+                                                                            <img alt="item" style="max-width: 6rem; max-height: 2rem" src="https://www.supportunicefindonesia.org/sites/public/template/default/img/security/logo-pci-white.png" alt="" class="img large ui-white">
+                                                                            <img alt="item" style="max-width: 6rem; max-height: 2rem" src="https://www.supportunicefindonesia.org/sites/public/template/default/img/security/logo-ssl-white-2.png" alt="" class="img large ui-white">
+                                                                    </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <footer id="page-footer" class="mobile-footer">
+        <div class="wrapper py-12">
+            <div class="flex  align-items-center flex-sm-column	gap-8 xbg-red">
+                <div class="srink-0" style="display: flex; width: 100%; justify-content: center; margin:0px 0px;"><img alt ="unicef icon" style="width: 60%; height: auto;" src="https://www.supportunicefindonesia.org/sites/public/template/default/img/unicef.png"></div>
+                <div class="w-100 text-sm-center">
+
+                    <div class="flex justify-center align-items-center flex-sm-row mb-0 fs-2">
+                        <a href="https://www.unicef.org/indonesia/id/tentang-kami?utm_source=ID-DigitalFRsite&amp;utm_medium=referral" target="_blank" class="mr-2">Situs UNICEF INDONESIA</a>
+                        <span class="mx-2">|</span>
+                        <a href="https://www.unicef.org/?utm_source=ID-DigitalFRsite&amp;utm_medium=referral" class="ml-2" target="_blank">Situs UNICEF Global</a>
+                    </div>
+
+                    <div class="flex justify-center align-items-center flex-sm-row mb-7 fs-1">
+                        <a href="https://www.supportunicefindonesia.org/faq?utm_source=footer" class="block-sm mr-2" target="_blank">FAQ</a>
+                        <span class="mx-2">|</span>
+                        <a href="https://www.unicef.org/legal?utm_source=ID-DigitalFRsite&amp;utm_medium=referral" class="block-sm ml-2" target="_blank">LEGAL</a>
+                    </div>
+
+                    <div class="flex align-items-center flex-sm-column mb-2">
+                        <a href="tel:02131111200">
+                            <img alt="icon phone" style="max-width: 14rem; max-height: 6rem;  margin-bottom: -2rem;" src="https://www.supportunicefindonesia.org/sites/public/template/default/img/white - call.png" alt="" class="img large ui-white">
+                        </a>
+
+                        <a href="mailto:donorlove@unicef.id">
+                            <img alt="icon mail" style="max-width: 10rem; max-height: 6rem; margin-left: 6rem;" src="https://www.supportunicefindonesia.org/sites/public/template/default/img/white email.png" alt="" class="img large ui-white">
+                        </a>
+                    </div>
+
+                    <div class="flex align-items-center flex-sm-column">
+                        <span class="fs-1">Registrasi No: 05723/D.5/05/2020</span>
+                        <span class="fs-1 bappenas">BAPPENAS - CPAP GOI - UNICEF 2021-2025</span>
+                    </div>
+
+                    <hr style="border-color: #1a1a1a; opacity: 0.1">
+                    
+                    <div class="flex align-items-center flex-sm-column justify-between gap-1">
+                        <div class="text-center">
+                            <p class="fs-1">Keamanan dan Privasi</p>
+                            <div class="flex flex-sm-column align-items-center gap-1">
+                                <div class="flex gap-1">
+                                                                            <img alt="item" style="max-width: 6rem; max-height: 2rem" src="https://www.supportunicefindonesia.org/sites/public/template/default/img/security/logo-iso27001-white.png" alt="" class="img large ui-white">
+                                                                            <img alt="item" style="max-width: 6rem; max-height: 2rem" src="https://www.supportunicefindonesia.org/sites/public/template/default/img/security/logo-aes256-new.png" alt="" class="img large ui-white">
+                                                                            <img alt="item" style="max-width: 6rem; max-height: 2rem" src="https://www.supportunicefindonesia.org/sites/public/template/default/img/security/logo-pci-white.png" alt="" class="img large ui-white">
+                                                                            <img alt="item" style="max-width: 6rem; max-height: 2rem" src="https://www.supportunicefindonesia.org/sites/public/template/default/img/security/logo-ssl-white-2.png" alt="" class="img large ui-white">
+                                                                    </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+</body>
+</head>
